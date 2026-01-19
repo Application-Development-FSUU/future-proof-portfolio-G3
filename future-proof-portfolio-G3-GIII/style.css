@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Orbitron", sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    120deg,
+    #ff004c,
+    #00eaff,
+    #7cff00,
+    #ff8c00,
+    #b700ff
+  );
+  background-size: 300% 300%;
+  animation: rgbShift 12s ease infinite;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  text-shadow:
+    0 0 8px rgba(255, 0, 76, 0.8),
+    0 0 16px rgba(0, 234, 255, 0.6),
+    0 0 32px rgba(183, 0, 255, 0.4);
+}
+
+
+.hero-statement {
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+/* SECTIONS */
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* PROJECTS */
+.project {
+  background: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* LEARNING */
+.learning ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #e5e7eb;
+  margin-top: 40px;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(10px);
+  padding: 40px 60px;
+  border-radius: 16px;
+}
+
+
+@keyframes rgbShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+body {
+  background-color: #050505;
+}
+
