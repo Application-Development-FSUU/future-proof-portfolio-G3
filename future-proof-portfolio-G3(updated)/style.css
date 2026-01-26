@@ -1,0 +1,224 @@
+:root {
+  --bg-color: #050505;
+  --text-color: #e5e7eb;
+  --muted-text: #d1d5db;
+  --card-bg: rgba(15, 15, 15, 0.9);
+  --footer-bg: #0f0f0f;
+}
+
+body.light {
+  --bg-color: #f4f6f8;
+  --text-color: #111827;
+  --muted-text: #374151;
+  --card-bg: #ffffff;
+  --footer-bg: #e5e7eb;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  font-family: "Rajdhani", sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+h1, h2, h3 {
+  font-family: "Orbitron", sans-serif;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  text-transform: uppercase;
+  text-shadow:
+    0 0 6px rgba(255, 0, 76, 0.9),
+    0 0 12px rgba(0, 234, 255, 0.7),
+    0 0 24px rgba(183, 0, 255, 0.6);
+}
+
+.hero-statement {
+  margin-top: 12px;
+  font-size: 1.3rem;
+  color: var(--muted-text);
+  text-shadow: 0 0 6px rgba(124, 255, 0, 0.3);
+}
+
+
+
+.project {
+  background: var(--card-bg);
+  color: var(--text-color);
+}
+
+
+.project:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 0 12px rgba(255, 0, 76, 0.4),
+    0 0 24px rgba(0, 234, 255, 0.3),
+    0 0 36px rgba(124, 255, 0, 0.25);
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  background: linear-gradient(
+    90deg,
+    #ff004c,
+    #00eaff,
+    #7cff00,
+    #ff8c00,
+    #b700ff
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-content {
+  max-width: 800px;
+  width: calc(100% - 40px);
+  margin: 0 auto;
+}
+
+footer {
+  background-color: var(--footer-bg);
+  color: var(--text-color);
+}
+
+
+#theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 10px 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.1rem;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+body.light #theme-toggle {
+  background: rgba(255, 255, 255, 0.8);
+  color: #111827;
+}
+
+
+
+section {
+  padding: 60px 32px;
+  max-width: 960px;
+  margin: auto;
+}
+
+@media (max-width: 600px) {
+  section {
+    padding: 50px 20px;
+  }
+
+  .hero-content {
+    padding: 32px 28px;
+  }
+  .profile-photo {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 16px;
+  }
+}
+
+.profile-photo {
+  width: 150px;          /* Size of the image */
+  height: 150px;
+  border-radius: 50%;    /* Makes it circular */
+  object-fit: cover;     /* Crop to fill circle without stretching */
+  margin-bottom: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.4);  /* Futuristic neon border */
+  box-shadow:
+    0 0 12px rgba(255, 0, 76, 0.5),
+    0 0 20px rgba(0, 234, 255, 0.3),
+    0 0 30px rgba(124, 255, 0, 0.2);  /* RGB glow effect */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05);
+  box-shadow:
+    0 0 18px rgba(255, 0, 76, 0.7),
+    0 0 28px rgba(0, 234, 255, 0.5),
+    0 0 40px rgba(124, 255, 0, 0.35);
+}
+
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.4);
+  box-shadow:
+    0 0 12px rgba(255, 0, 76, 0.5),
+    0 0 20px rgba(0, 234, 255, 0.3),
+    0 0 30px rgba(124, 255, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05);
+  box-shadow:
+    0 0 18px rgba(255, 0, 76, 0.7),
+    0 0 28px rgba(0, 234, 255, 0.5),
+    0 0 40px rgba(124, 255, 0, 0.35);
+}
+
+@media (max-width: 600px) {
+  .profile-photo {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 16px;
+  }
+}
+
+
+my-portfolio/
+├── index.html
+├── style.css
+├── script.js
+└── mypic.jpg      ← your profile picture here
+
+.contact {
+  text-align: center;
+}
+
+.contact-box {
+  margin-top: 15px;
+}
+
+.email-link {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 1.1rem;
+  color: #00eaff;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.email-link:hover {
+  color: #7cff00;
+  border-bottom: 1px solid #7cff00;
+  text-shadow:
+    0 0 8px rgba(0, 234, 255, 0.5),
+    0 0 12px rgba(124, 255, 0, 0.3);
+}
