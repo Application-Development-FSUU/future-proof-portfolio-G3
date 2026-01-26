@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../future-proof-portfolio_G3"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "future-proof-portfolio_G3"
+	}
+}
